@@ -1,0 +1,46 @@
+body{
+    margin: 0 auto;
+}
+
+h1{
+    font-size: 96px;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 20px;
+    color: rgb(240, 101, 171);
+
+}
+
+.top-container{
+    background-color: rgb(250, 221, 239);
+    text-align: center;
+    padding: 80px;
+}
+.top-container p{
+
+        font-size: 36px;
+        font-weight: bold;
+        margin: 0;
+        color: #201c31;
+   }
+
+.top-container h2{
+
+        font-weight: normal;
+        font-family: 'Times New Roman', Times, serif;
+        line-height: 2;
+        font-size: 24px;
+        color: black;
+        
+   }
+
+
+.profile-image{
+    height: 200px;
+    border-radius: 100%;
+    margin-top: 3%;
+}
+
+.text-center p{
+    margin-bottom:50%;
+}
